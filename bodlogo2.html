@@ -1,0 +1,33 @@
+<html>
+   <head>
+    <style>
+        body {
+            text-decoration: none;
+            padding: 15px;
+            background-color: rgb(71, 99, 255);
+            margin: 5px;
+        }
+    </style>
+   </head>
+    <body>
+    <input type="number" id="b">
+    <button onclick="w()">Check</button>
+    <p id="o"></p>
+    <script>
+        function w() {
+            let b = Number(document.getElementById("b").value);
+            let sum = 0;
+
+            for (let i=1; i<=b; i++) {
+                sum =sum+i;
+            }
+
+            document.getElementById("o").innerHTML =
+                "niilber= " + sum;
+        }
+    </script>
+
+    <a href="bodlogo1.html">pg1</a>
+    <a href="bodlogo3.html">pg3</a>
+   </body>
+</html>

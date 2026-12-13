@@ -1,0 +1,31 @@
+<html>
+<head>
+    <style>
+        body {
+            text-decoration: none;
+            padding: 15px;
+            background-color: rgb(215, 220, 54);
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <input type="number" id="n">
+    <button onclick="a()">Check</button>
+    <p id="k"></p>
+    <script>
+        function a() {
+            let n=Number(document.getElementById("n").value);
+
+            if (n===4) {
+                document.getElementById("k").innerHTML = "4-тэй тэнцүү";
+            } else {
+                document.getElementById("k").innerHTML = "4-тэй тэнцүү биш";
+            }
+        }
+    </script>
+
+    <a href="bodlogo2.html">pg2</a>
+    <a href="bodlogo3.html">pg3</a>
+</body>
+</html>

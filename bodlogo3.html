@@ -1,0 +1,37 @@
+<html>
+<head>
+    <title>Бодлого 3</title>
+    <style>
+        a {
+            text-decoration: none;
+            padding: 15px;
+            background-color: rgb(124, 222, 255);
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <input type="number" id="k">
+    <button onclick="e()">click</button>
+    <p id="demo"></p>
+
+    <script>
+        function e() {
+            var k=document.getElementById("k").value;
+            var count=0;
+            var i=0;
+
+            while (i<k) {
+                count = count + (k=="5");
+                i++;
+            }
+
+            document.getElementById("hariu").innerHTML
+        }
+    </script>
+
+    <br><br>
+    <a href="bodlogo1.html">pg1</a>
+    <a href="bodlogo2.html">pg2</a>
+</body>
+</html>
